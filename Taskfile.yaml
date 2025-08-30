@@ -1,0 +1,11 @@
+version: 3
+
+tasks:
+  run:
+    desc: Run my DNS Server
+    cmds:
+      - go run ./app
+  build:
+    desc: Build my DNS Server
+    cmds:
+      - go build -o mydns ./app/*.go
